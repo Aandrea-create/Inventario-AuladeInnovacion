@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.computer-details {
+    text-align: left;
+    margin-left: 15%;
+}
+
+.computer-details h2 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.computer-details p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.computer-details p strong {
+    font-weight: bold;
+}
+
+.info-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px; 
+}
+
+.text-info {
+    flex: 1;
+}
+
+.image-info {
+    flex-shrink: 0;
+    margin-top: 0; 
+    margin-right: 0; 
+}
+
+.computer-image {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    margin-left: -40%;
+    max-width: 100%;
+    margin-right: 15px; 
+}
+
+.computer-image:hover {
+    transform: scale(1.03);
+}
+
+.btn-container {
+    text-align: right;
+    margin-top: 30px;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #6c2d2d;
+    color: white;
+    text-decoration: none;
+    border-radius: 18px;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-back:hover {
+    background-color: #4b0101;
+}
+
+.computer-details p {
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .computer-image {
+        width: 250px;
+    }
+
+    .info-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn-container {
+        text-align: center;
+    }
+}

@@ -1,0 +1,141 @@
+
+
+body {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.input-group, .input-full {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.input-group input,
+.input-group select,
+.input-full textarea {
+    width: 90%;
+    font-size: 16px;
+}
+
+.input-full textarea {
+    height: 120px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+button, .btn-back {
+    background-color: #6c2d2d;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+button:hover, .btn-back:hover {
+    background-color: #4b0101;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input, select, textarea, button {
+        font-size: 14px;
+    }
+
+    .button-container {
+        flex-direction: column;
+    }
+}
+
+input[type="file"] {
+    border: none;
+    background-color: #f9f9f9;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn-back {
+    background-color: #999;
+    padding: 10px 20px;
+    border-radius: 18px;
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-back:hover {
+    background-color: #777;
+    transform: translateY(-2px);
+}

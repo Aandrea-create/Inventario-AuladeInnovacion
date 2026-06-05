@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input[type="text"], input[type="file"], select, textarea {
+    width: 90%;
+}
+
+textarea {
+    height: 120px;
+    width: 95%;
+}
+
+.input-group {
+    width: 48%; 
+}
+
+.input-full {
+    width: 100%; 
+}
+
+.button-container {
+    display: flex;
+    justify-content: center; 
+    gap: 10px; 
+    margin-top: 20px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+button, .btn-back {
+    background: #6c2d2d;
+    color: #fff;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 18px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover, .btn-back:hover {
+    background-color: #4b0101; 
+    transform: translateY(-2px); 
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input, select, textarea, button {
+        font-size: 14px;
+    }
+
+    .input-group {
+        width: 100%; 
+    }
+}

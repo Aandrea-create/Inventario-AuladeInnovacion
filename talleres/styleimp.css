@@ -1,0 +1,100 @@
+body {
+    overflow-x: hidden; 
+}
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80.2vh; 
+    background-color: #f7f7f7;
+    font-family: 'Dosis', sans-serif;
+    width: 100%; 
+    max-width: 100%; 
+    overflow: hidden; 
+}
+
+
+.opciones-container {
+    background-color: white; 
+    border-radius: 10px;
+    padding: 30px 20px; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+    text-align: center;
+    max-width: 500px; 
+    width: calc(100% - 40px); 
+    margin: 0 auto; 
+}
+
+
+
+.opciones-container h1 {
+    font-size: 24px;
+    color: #782424; 
+    margin-bottom: 20px;
+}
+
+
+.opciones {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 15px;
+    overflow: hidden; 
+}
+
+
+.opcion {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: white;
+    color: #782424; 
+    border: 2px solid #782424;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+
+.opcion.seleccionada {
+    background-color: #782424;
+    color: white;
+}
+
+.opcion:hover {
+    background-color: #f44336;
+    color: white;
+}
+
+.boton-imprimir {
+    margin-top: 20px;
+}
+
+.btn-imprimir, .btn-pdf {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin: 10px 5px;
+    border: none;
+}
+
+.btn-imprimir {
+    background-color: #782424;
+    color: white;
+}
+
+.btn-pdf {
+    background-color: #4caf50;
+    color: white;
+}
+
+.btn-imprimir:hover, .btn-pdf:hover {
+    background-color: #f44336;
+}

@@ -1,0 +1,35 @@
+.content-container {
+    display: flex;
+    flex: 1;
+    transition: margin-left 0.3s ease;
+}
+
+.content {
+    padding-left: 50px;
+    width: 100%;
+}
+
+.seccion {
+    margin-bottom: 20px;
+}
+
+.sidebar.collapsed+.content-container {
+    padding-left: 60px;
+}
+
+.table-container {
+    max-width: 800px; /* Ajusta el ancho máximo */
+    margin: 0 auto;   /* Centra la tabla horizontalmente */
+    padding: 20px;    /* Espaciado alrededor de la tabla */
+}
+.btn {
+    font-size: 14px;
+}
+
+.table-container .btn {
+    margin-right: 5px;
+}
+
+.table-container a.btn-danger {
+    margin-left: 5px;
+}

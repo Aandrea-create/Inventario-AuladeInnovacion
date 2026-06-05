@@ -1,0 +1,213 @@
+/* Estilo general */
+body {
+    background-color: #f8f9fa; /* Fondo gris claro */
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: #782424; /* Rojo oscuro */
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* Estilo para las tarjetas */
+.card {
+    border: 1px solid #782424; /* Borde rojo oscuro */
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff; /* Fondo blanco */
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.card-header {
+    background-color: #782424 !important; /* Fondo rojo oscuro */
+    color: #ffffff !important; /* Texto blanco */
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    text-transform: uppercase;
+}
+
+/* Estilo para las tablas */
+.table-container {
+    overflow-x: auto; /* Permite el desplazamiento horizontal */
+    -webkit-overflow-scrolling: touch; /* Mejora el desplazamiento en dispositivos táctiles */
+    margin-top: 20px;
+}
+
+/* Tabla responsiva y con barra deslizante */
+.table-responsive {
+    max-height: 300px; /* Limitar la altura de la tabla a 300px */
+    overflow-y: auto; /* Permite el desplazamiento vertical */
+    -webkit-overflow-scrolling: touch; /* Soporte para dispositivos móviles */
+    margin-bottom: 20px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); /* Sombra para la tabla */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #e5e5e5; /* Fondo gris claro */
+    color: #000000; /* Texto negro */
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd; /* Borde gris claro */
+    text-transform: uppercase;
+}
+
+.table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+    border: 1px solid #ddd; /* Borde gris claro */
+}
+
+/* Efecto hover en filas */
+.table-hover tbody tr:hover {
+    background-color: #ffe5e5; /* Fondo rosa claro */
+    cursor: pointer;
+}
+
+/* Estilo para las imágenes (avatar) */
+img {
+    max-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #b11226; /* Borde rojo oscuro */
+}
+
+/* Botón de Estado */
+.btn-estado {
+    padding: 0.4em 1em;
+    font-size: 0.85em;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.btn-estado[data-estado="ACTIVO"] {
+    background-color: #28a745; /* Verde */
+}
+
+.btn-estado[data-estado="DESACTIVADO"] {
+    background-color: #dc3545; /* Rojo */
+}
+
+.btn-estado:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    opacity: 0.9;
+}
+
+/* Botones de Acción (Editar y Eliminar) */
+.btn-accion {
+    padding: 0.4em 0.8em;
+    font-size: 0.85em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    margin-right: 0.5em;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+.btn-editar {
+    background-color: #ffc107; /* Amarillo */
+    color: #000;
+}
+
+.btn-eliminar {
+    background-color: #dc3545; /* Rojo */
+}
+
+.btn-accion:hover {
+    transform: scale(1.1);
+    opacity: 0.85;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Botón de editar */
+.btn-editar:hover {
+    background-color: #d39e00; /* Amarillo más oscuro */
+}
+
+/* Botón de eliminar */
+.btn-eliminar:hover {
+    background-color: #c9302c; /* Rojo oscuro */
+}
+
+/* Responsividad */
+@media (max-width: 992px) {
+    .card {
+        margin: 10px;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-header {
+        font-size: 1rem;
+        padding: 8px;
+    }
+
+    .table th,
+    .table td {
+        font-size: 0.8rem;
+        padding: 5px;
+    }
+}
+
+/* Estilo para el contenedor de tablas con barra deslizante */
+.table-responsive {
+    overflow-x: auto; /* Permitir desplazamiento horizontal */
+    -webkit-overflow-scrolling: touch; /* Soporte para dispositivos móviles */
+    margin-bottom: 20px;
+    max-height: 300px; /* Limitar la altura de la tabla */
+}
+
+/* Botón de "Ver más" */
+.btn-info {
+    background-color: #a96a6a;
+    border-color: #a96a6a;
+    color: white;
+    font-family: cursive;
+}
+
+.btn-info:hover {
+    background-color: #752727; 
+    border-color: #752727;
+    color: white;
+}
+
+.btn-info:focus, .btn-info:active {
+    background-color: #c24911; /* Naranja aún más oscuro */
+    border-color: #c24911;
+}
+
+.btn-danger2{
+    background-color: #a96a6a;
+    border-color: #a96a6a;
+    color: white;
+    font-family: cursive;
+}
